@@ -1,0 +1,105 @@
+:root {
+  --bg: #08080d;
+  --panel: #111019;
+  --ink: #f5eee8;
+  --muted: #aaa2ad;
+  --pink: #f08ab7;
+  --orange: #e9a071;
+  --line: rgba(255,255,255,.2);
+  --page: min(1320px, 86vw);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: var(--bg); }
+body { margin: 0; color: var(--ink); background: var(--bg); font-family: Arial, Helvetica, sans-serif; overflow-x: hidden; }
+a { color: inherit; text-decoration: none; }
+.site-header { position: absolute; z-index: 20; inset: 0 0 auto; width: 100%; height: 76px; display: flex; align-items: center; justify-content: space-between; padding: 0 7vw; color: #fff; border-bottom: 1px solid rgba(255,255,255,.13); font-size: 10px; letter-spacing: 2px; }
+.brand { font-weight: 900; letter-spacing: 2.5px; white-space: nowrap; }
+.brand span { color: var(--pink); padding: 0 5px; }
+.site-header nav { display: flex; gap: clamp(16px, 3vw, 42px); }
+.site-header nav a, .header-index { color: rgba(255,255,255,.72); transition: color .2s; }
+.site-header nav a:hover, .header-index:hover { color: var(--pink); }
+.header-index span { color: var(--pink); margin-left: 10px; }
+.hero { min-height: 100svh; position: relative; display: flex; align-items: end; padding: 15vh 9vw 12vh; isolation: isolate; overflow: hidden; background: #20152d; }
+.hero-art { position: absolute; inset: -3%; z-index: -2; background-image: url('https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&imdensity=1&imwidth=1920'); background-size: cover; background-position: center 42%; transform: scale(1.04); will-change: transform; }
+.hero-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(10,7,17,.74), rgba(10,7,17,.08) 85%), linear-gradient(0deg, rgba(8,8,13,.82), transparent 68%); }
+.hero-copy { max-width: 900px; position: relative; }
+.eyebrow, .section-kicker { font-size: 10px; letter-spacing: 4px; font-weight: 700; color: var(--pink); }
+.hero h1 { margin: 24px 0 20px; font-size: clamp(72px, 13vw, 190px); line-height: .78; letter-spacing: -.075em; font-weight: 900; }
+h1 em, h2 em { color: var(--pink); font-style: normal; }
+.hero-description { max-width: 520px; color: rgba(255,255,255,.82); line-height: 1.7; font-size: clamp(14px, 1.4vw, 18px); }
+.scroll-cue { margin-top: 58px; display: inline-flex; align-items: center; gap: 14px; font-size: 9px; letter-spacing: 3px; color: rgba(255,255,255,.75); }
+.scroll-line { display: inline-block; width: 46px; height: 1px; background: var(--pink); }
+.hero-index { position: absolute; right: 7vw; bottom: 12vh; font-size: 12px; letter-spacing: 3px; }
+.hero-index span { color: var(--pink); margin: 0 7px; }
+.section-pad { padding: 130px max(7vw, calc((100vw - 1320px)/2)); }
+.section-kicker { display: flex; align-items: center; gap: 18px; color: rgba(255,255,255,.64); }
+.section-kicker span { color: var(--pink); }
+.intro { background: #0c0b12; }
+.intro-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 8vw; align-items: end; margin-top: 70px; }
+h2 { font-size: clamp(52px, 8vw, 112px); line-height: .88; letter-spacing: -.07em; margin: 0; font-weight: 900; }
+.intro-text { max-width: 560px; color: var(--muted); line-height: 1.85; }
+.lead { font-size: clamp(18px, 2vw, 24px); line-height: 1.55; color: var(--ink); }
+.rule { width: 90px; height: 3px; background: var(--pink); margin-top: 30px; }
+.scroll-story { height: 230vh; position: relative; background: #11101a; }
+.story-sticky { position: sticky; top: 0; height: 100svh; overflow: hidden; isolation: isolate; background: #171421; }
+.story-image { position: absolute; inset: -5%; z-index: -2; background-image: url('https://www.rockstargames.com/VI/_next/static/media/launch-trailer.0.fbrrtu5j-9_.jpg?akim=1&imdensity=1&imwidth=1920'); background-position: center; background-size: cover; will-change: transform; }
+.story-overlay { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(9,7,16,.75), rgba(9,7,16,.2)), linear-gradient(0deg, rgba(9,7,16,.8), transparent 75%); }
+.story-top, .story-bottom { position: absolute; left: 7vw; right: 7vw; display: flex; justify-content: space-between; color: rgba(255,255,255,.7); font-size: 9px; letter-spacing: 3px; }
+.story-top { top: 38px; }
+.story-bottom { bottom: 34px; }
+.story-bottom b { color: var(--pink); margin: 0 6px; }
+.story-panel { position: absolute; left: 9vw; bottom: 17%; max-width: 780px; width: 78vw; will-change: opacity, transform; }
+.story-panel h2 { font-size: clamp(58px, 9vw, 130px); margin: 24px 0; }
+.story-panel p:not(.eyebrow) { color: rgba(255,255,255,.8); max-width: 540px; line-height: 1.8; }
+.story-panel-b { opacity: 0; transform: translateY(45px); }
+.progress-track { position: absolute; bottom: 0; height: 3px; left: 0; right: 0; background: rgba(255,255,255,.22); }
+.progress-track span { display: block; width: 0; height: 100%; background: var(--pink); }
+.media-section { background: #0a0910; }
+.section-heading { display: flex; justify-content: space-between; gap: 50px; align-items: end; margin: 55px 0 60px; }
+.section-heading p { max-width: 330px; color: var(--muted); line-height: 1.8; }
+.media-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px; }
+.media-card { min-width: 0; background: #15131d; }
+.media-card-large { grid-row: span 2; }
+.media-image { min-height: 230px; background-size: cover; background-position: center; transition: transform .7s cubic-bezier(.2,.7,.2,1); }
+.media-card-large .media-image { min-height: 520px; }
+.media-card:hover .media-image { transform: scale(1.025); }
+.image-trailer { background-image: url('https://www.rockstargames.com/VI/_next/static/media/an-extended-look.0zw.9~1j0ne~4.jpg?akim=1&imdensity=1&imwidth=1440'); }
+.image-music { background-image: url('https://www.rockstargames.com/VI/_next/static/media/musicDesktop.0zwcbzhynnsc-.jpg?akim=1&imdensity=1&imwidth=1440'); }
+.image-gallery { background-image: url('https://www.rockstargames.com/VI/_next/static/media/screenshotsDesktop.0q9.0q677hl7h.jpg?akim=1&imdensity=1&imwidth=1440'); }
+.media-caption { padding: 22px 25px 26px; }
+.media-caption span { color: var(--pink); font-size: 9px; letter-spacing: 3px; }
+.media-caption h3 { margin: 12px 0 0; font-size: clamp(15px, 2vw, 23px); letter-spacing: -.5px; }
+.distribution { background: #12101a; }
+.distribution-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 10vw; align-items: end; margin-top: 75px; }
+.distribution-copy { color: var(--muted); line-height: 1.8; max-width: 560px; }
+.distribution-tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 30px; }
+.distribution-tags span { border: 1px solid rgba(255,255,255,.25); border-radius: 30px; padding: 10px 15px; color: var(--ink); font-size: 9px; letter-spacing: 2px; }
+.closing { min-height: 90svh; position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: center; overflow: hidden; }
+.closing-backdrop { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(8,8,13,.9), rgba(8,8,13,.38)), url('https://www.rockstargames.com/VI/_next/static/media/onlyInLeonidaDesktop.15y2n40f3axwo.jpg?akim=1&imdensity=1&imwidth=1440') center/cover; opacity: .8; }
+.closing h2 { margin: 30px 0; font-size: clamp(70px, 12vw, 165px); }
+.closing-copy { max-width: 420px; color: rgba(255,255,255,.78); line-height: 1.8; }
+.closing-footer { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); padding-top: 22px; margin-top: 100px; color: rgba(255,255,255,.55); font-size: 9px; letter-spacing: 2px; }
+.disclaimer { padding: 22px 7vw; background: #050509; color: #77717e; font-size: 11px; line-height: 1.6; text-align: center; }
+[data-reveal] { opacity: 0; transform: translateY(35px); transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
+[data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+@media (max-width: 760px) {
+  .site-header { height: 64px; padding: 0 5vw; }
+  .site-header nav { display: none; }
+  .hero { padding: 14vh 7vw 13vh; }
+  .hero-art { background-position: 58% center; }
+  .hero-index { right: 7vw; bottom: 5vh; }
+  .section-pad { padding: 90px 7vw; }
+  .intro-grid, .distribution-layout { grid-template-columns: 1fr; gap: 35px; margin-top: 48px; }
+  .section-heading { display: block; margin: 45px 0; }
+  .section-heading p { margin-top: 25px; }
+  .media-grid { grid-template-columns: 1fr; }
+  .media-card-large { grid-row: auto; }
+  .media-card-large .media-image { min-height: 300px; }
+  .media-image { min-height: 240px; }
+  .story-panel { left: 7vw; width: 86vw; bottom: 16%; }
+  .story-top, .story-bottom { left: 7vw; right: 7vw; font-size: 8px; letter-spacing: 1.5px; }
+  .closing-footer { flex-direction: column; margin-top: 65px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
